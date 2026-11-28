@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE AK RESTAURANT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>THE AK RESTAURANT</h1>
+        <p>Fresh, Delicious & Hygienic Food</p>
+    </header>
+
+    <!-- Restaurant Banner Photo -->
+    <div class="banner">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=250" alt="Restaurant Interior">
+    </div>
+
+    <!-- Veg & Non-Veg Menu Table -->
+    <section class="menu-section">
+        <h2>Our Special Menu</h2>
+        <table>
+            <tr>
+                <th>Veg Items</th>
+                <th>Price</th>
+                <th>Non-Veg Items</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>Burger</td>
+                <td>₹80</td>
+                <td>Chicken</td>
+                <td>₹220</td>
+            </tr>
+            <tr>
+                <td>Paneer</td>
+                <td>₹180</td>
+                <td>Mutton</td>
+                <td>₹320</td>
+            </tr>
+            <tr>
+                <td>Veg Biryani</td>
+                <td>₹140</td>
+                <td>Chicken Biryani</td>
+                <td>₹200</td>
+            </tr>
+            <tr>
+                <td>Masala Dosa</td>
+                <td>₹100</td>
+                <td>Egg Curry</td>
+                <td>₹130</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Quick Order Section -->
+    <section class="order-section">
+        <h2>Place Your Order</h2>
+        <select id="foodItem">
+            <option value="">-- Select Food Item --</option>
+            <option value="Burger (₹80)">Burger - ₹80</option>
+            <option value="Paneer (₹180)">Paneer - ₹180</option>
+            <option value="Chicken (₹220)">Chicken - ₹220</option>
+            <option value="Mutton (₹320)">Mutton - ₹320</option>
+        </select>
+        <input type="number" id="qty" placeholder="Quantity" min="1" value="1">
+        <button onclick="orderFood()">Order Now</button>
+        <p id="orderMsg"></p>
+    </section>
+
+    <footer>
+        <p>Created by Ashish Kumar | Computer Science Engineering</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
